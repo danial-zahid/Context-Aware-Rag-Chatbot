@@ -1,0 +1,27 @@
+# =====================================================
+# RAG Chatbot - Dependencies
+# =====================================================
+
+# LangChain core framework
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-core==0.3.59
+
+# Ollama LLM integration
+langchain-ollama==0.3.3
+
+# PDF loading
+pypdf==5.6.0
+
+# Text embeddings (HuggingFace)
+langchain-huggingface==0.2.0
+sentence-transformers==4.1.0
+
+# FAISS vector store (CPU version)
+faiss-cpu==1.11.0
+
+# Streamlit UI
+streamlit==1.45.1
+
+# Utilities
+python-dotenv==1.1.0
